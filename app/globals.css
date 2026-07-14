@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand */
+  --brand:           #1C1C1C;
+  --brand-hover:     #C8F542;
+  --second:          #C8F542;
+  --accent:          #27E5CF;
+  --mute:            #E3E3E3;
+
+  /* Text */
+  --ink:             #212121;
+  --subtitle:        #737373;
+  --hairline-mid:    #575757;
+  --on-dark:         #F5F5F5;
+
+  /* Surface */
+  --canvas:          #F4F3EE;
+  --canvas-soft:     #FAF9F4;
+  --canvas-softer:   #F5F7FA;
+  --white:           #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-space-grotesk), 'Space Grotesk', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.marquee-animate {
+  animation: marquee-scroll 20s linear infinite;
+}
